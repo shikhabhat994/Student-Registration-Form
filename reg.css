@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+    margin: 0;
+    padding: 30px;
+}
+
+/* Main Container */
+.container {
+    width: 65%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 32px;
+}
+
+h2 {
+    text-align: center;
+    color: #2563eb;
+}
+
+p {
+    text-align: center;
+    color: #555;
+}
+
+/* Horizontal Line */
+hr {
+    border: 1px solid #ddd;
+    margin: 25px 0;
+}
+
+/* Fieldset */
+fieldset {
+    border: 2px solid #93c5fd;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+/* Legend */
+legend {
+    color: #1e40af;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 5px 10px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input Fields */
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Focus Effect */
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Buttons */
+button {
+    padding: 12px 30px;
+    margin: 20px 10px 0 0;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #1e40af;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        width: 100%;
+        padding: 20px;
+    }
+}
